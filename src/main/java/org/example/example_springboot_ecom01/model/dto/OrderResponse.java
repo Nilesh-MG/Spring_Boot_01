@@ -9,6 +9,6 @@ public record OrderResponse(
         String email,
         String status,
         LocalDate orderDate,
-        List<OrderItemResponse> itesm
+        List<OrderItemResponse> items
 ) {
 }
