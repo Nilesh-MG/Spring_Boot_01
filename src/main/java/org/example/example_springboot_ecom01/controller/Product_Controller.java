@@ -1,5 +1,6 @@
 package org.example.example_springboot_ecom01.controller;
 
+import jakarta.annotation.Nullable;
 import org.example.example_springboot_ecom01.model.Product;
 import org.example.example_springboot_ecom01.service.Product_Service;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -56,7 +57,7 @@ public class Product_Controller {
 
     }
     @PutMapping("/product/{id}")
-    public ResponseEntity<String> updateProduct(@PathVariable int id, @RequestPart Product product, @RequestPart MultipartFile imageFile){
+    public ResponseEntity<String> updateProduct(@PathVariable int id, @RequestPart Product product, @RequestPart @Nullable MultipartFile imageFile){
         Product updateProduct = null;
         try{
             updateProduct = productService.addorUpdateProduct(product, imageFile);
